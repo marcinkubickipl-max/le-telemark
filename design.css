@@ -1,0 +1,129 @@
+.alpine {
+  --paper: #f5f6f1;
+  --ink: #193438;
+  --muted: #506363;
+  --rule: #bccbc5;
+  --pine: #254749;
+  --gutter: clamp(22px, 7vw, 110px);
+  font-family: "DM Sans", Arial, sans-serif;
+  line-height: 1.55;
+}
+.alpine h1, .alpine h2, .alpine h3, .alpine-brand > span {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  font-synthesis: none;
+}
+.alpine-hero {
+  isolation: isolate;
+  position: relative;
+  min-height: clamp(635px, 53vw, 820px);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: #263b51;
+  color: #fff;
+}
+.alpine-backdrop, .alpine-hero::before { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; }
+.alpine-backdrop { z-index: -2; object-fit: cover; object-position: center 62%; }
+.alpine-hero::before {
+  content: "";
+  background: linear-gradient(180deg, #10232e75 0%, transparent 30%, #13253110 58%, #10252b48 100%),
+    radial-gradient(ellipse at 50% 52%, #152c4959, transparent 68%);
+}
+.alpine-header {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin: 0 clamp(20px, 5vw, 78px);
+  min-height: 93px;
+  border-bottom: 1px solid rgb(255 255 255 / 32%);
+}
+.alpine-brand { display: grid; justify-items: start; line-height: .9; color: inherit; text-decoration: none; flex-shrink: 0; }
+.alpine-brand > span { font-size: 39px; letter-spacing: -.038em; }
+.alpine-brand small { margin-top: 7px; font-size: 11px; font-weight: 600; letter-spacing: .11em; }
+.alpine-header nav { display: flex; align-items: center; gap: clamp(18px, 3.2vw, 48px); font-size: 14px; font-weight: 600; }
+.alpine-header nav a, .alpine-footer a { text-decoration: none; }
+.alpine-header nav a:hover, .alpine-footer > a:last-child:hover { text-decoration: underline; text-underline-offset: 5px; }
+.alpine-light { color: #1d383d; background: #f6f8ef; font-size: 14px; }
+.alpine-light:hover { color: #fff; background: #254749; border-color: #f6f8ef; }
+.alpine-light:focus-visible { outline-color: #fff; }
+.alpine-button { color: #fff; background: #26484a; font-size: 14px; }
+.alpine-button:hover { background: #183535; }
+.alpine-button:focus-visible { outline-color: var(--ink); }
+
+.alpine-hero-copy { align-self: center; padding: 52px 18px 98px; text-align: center; }
+.alpine-hero-copy > p:first-child { margin-bottom: 12px; color: #f3f5ef; font-size: 14px; font-weight: 600; letter-spacing: .095em; }
+.alpine h1 { font-size: clamp(84px, 11vw, 173px); line-height: .85; letter-spacing: -.033em; text-shadow: 0 3px 28px #15212c60; }
+.alpine h1 em { font-weight: 400; }
+.alpine-hero-copy > p:last-child { margin-top: 30px; color: #fff; font-size: clamp(15px, 1.45vw, 21px); text-shadow: 0 2px 9px #0f2028; }
+
+.stay-bar {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr .8fr auto;
+  align-items: center;
+  gap: 18px;
+  width: min(calc(100% - 2 * var(--gutter)), 1100px);
+  margin: -42px auto 0;
+  padding: 15px 20px 15px 26px;
+  background: #fff;
+  box-shadow: 0 13px 36px #1934381c;
+}
+.stay-bar label { gap: 3px; padding: 4px 12px 4px 0; border-right: 1px solid #d5dddd; font-size: 12px; color: var(--muted); }
+.stay-bar :is(input, select) { width: 100%; min-width: 0; min-height: 32px; padding: 0 3px 0 0; border: 0; border-radius: 0; background: #fff; color: var(--ink); font-size: 15px; }
+.stay-bar .button { min-height: 54px; }
+.alpine-section { padding: clamp(62px, 8vw, 121px) var(--gutter); max-width: 1580px; margin-inline: auto; }
+.alpine h2 { font-size: clamp(51px, 6.3vw, 101px); line-height: .88; letter-spacing: -.035em; }
+.alpine-section-heading { text-align: center; margin-bottom: 39px; }
+.alpine-section-heading p { max-width: 48ch; margin: 17px auto 0; color: var(--muted); font-size: 17px; }
+.room-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(15px, 3vw, 46px); }
+.room img { aspect-ratio: 1.55; object-fit: cover; }
+.room-body { padding: 19px 0 20px; border-bottom: 1px solid var(--rule); }
+.room h3 { font-size: clamp(32px, 3.4vw, 54px); line-height: 1; letter-spacing: -.025em; }
+.room p { margin: 7px 0 15px; color: var(--muted); }
+.room .text-link { font-size: 14px; }
+
+.alpine-chalet { display: grid; grid-template-columns: 1fr 1fr; align-items: stretch; background: #203d41; color: #fff; }
+.alpine-chalet img { height: 100%; min-height: 370px; object-fit: cover; }
+.alpine-chalet > div { align-self: center; padding: clamp(43px, 6vw, 98px) var(--gutter); }
+.alpine-chalet p { max-width: 31ch; margin: 24px 0; color: #e6eeea; }
+.alpine-location { display: grid; grid-template-columns: .85fr 1.15fr; align-items: center; gap: clamp(24px, 5vw, 79px); }
+.alpine-location address { margin: 21px 0; color: var(--muted); font-style: normal; font-size: 17px; }
+.alpine-location img { aspect-ratio: 1.55; object-fit: cover; }
+.alpine-footer { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: 15px 24px; padding: 30px var(--gutter); background: #203d41; color: #fff; font-size: 13px; }
+.alpine-footer p { color: #d7e3de; }
+.alpine .demo-dialog h2 { font-size: clamp(36px, 6vw, 57px); }
+
+@media (max-width: 930px) {
+  .stay-bar { width: calc(100% - 40px); gap: 13px; padding-inline: 16px; }
+  .stay-bar .button { gap: 7px; padding-inline: 12px; }
+}
+@media (max-width: 760px) {
+  .alpine-header { min-height: 70px; margin-inline: 16px; gap: 8px; }
+  .alpine-header .button { min-height: 42px; padding: 8px 10px; gap: 7px; font-size: 12px; }
+  .alpine-header .button span { display: none; }
+  .alpine-header nav { right: 0; left: 0; }
+  .alpine-brand > span { font-size: 32px; }
+  .alpine-brand small { margin-top: 5px; font-size: 10px; }
+  .alpine-hero { min-height: clamp(520px, 112vw, 625px); }
+  .alpine-hero-copy { padding: 49px 16px 112px; }
+  .alpine h1 { font-size: clamp(76px, 15vw, 112px); }
+  .alpine-hero-copy > p:first-child { font-size: 12px; }
+  .alpine-hero-copy > p:last-child { margin-top: 24px; }
+  .alpine-backdrop { object-position: center 55%; }
+  .stay-bar { width: calc(100% - 32px); margin-top: -77px; grid-template-columns: 1fr 1fr; gap: 12px; padding: 14px; }
+  .stay-bar label { border: 0; padding: 3px 7px; background: #f1f3ef; }
+  .stay-bar :is(input, select) { background: transparent; }
+  .stay-bar .button { min-height: 42px; white-space: normal; line-height: 1.2; text-align: left; }
+  .alpine-section-heading { margin-bottom: 25px; }
+  .room-grid { gap: 28px; }
+  .alpine-chalet, .alpine-location { grid-template-columns: 1fr; }
+  .alpine-chalet img { min-height: 0; max-height: 390px; aspect-ratio: 1.45; }
+  .alpine-location img { aspect-ratio: 1.43; }
+}
+@media (max-width: 495px) {
+  .room-grid { grid-template-columns: 1fr; }
+  .room-body { padding-top: 13px; }
+}
