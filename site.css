@@ -48,6 +48,8 @@ header nav a { min-height: 34px; display: inline-flex; align-items: center; }
 .alpine .feature-card h2, .alpine .feature-card h3 { margin-bottom: 7px; font-size: clamp(33px, 4vw, 58px); line-height: .92; }
 .feature-card .listing-meta { margin-bottom: 8px; font-size: 13px; font-weight: 700; }
 .feature-card .listing-detail { margin-bottom: 8px; font-weight: 700; }
+.feature-card .photo-credit { margin-bottom: 10px; font-size: 13px; }
+.editorial-pair .photo-credit, .alpine-chalet .photo-credit { font-size: 13px; }
 .feature-card .text-link { font-size: 14px; }
 .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
 .projects-grid img { aspect-ratio: 1.52; }
